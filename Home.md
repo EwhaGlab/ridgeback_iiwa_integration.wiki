@@ -1,4 +1,4 @@
-<img src="https://github.com/EwhaGlab/ridgeback_iiwa_integration/blob/master/doc/img/demo.png" width="800">
+<img src="https://github.com/EwhaGlab/ridgeback_iiwa_integration/blob/master/doc/img/demo.png" width="600">
 
 This wiki aims to provide the information needed to use and extend the ROS packages for KUKA iiwa LBR and Clearpath Ridgeback. We aim not to replace the original documentation for both robots as much as possible. 
 
